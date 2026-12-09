@@ -39,7 +39,7 @@ render that isn't usable [never bills](https://slideforge.dev/pricing).
 
 ## Picking forms
 
-Each slide is a `form` plus its typed fields. Browse all 150+ layouts and their exact payload schemas at
+Each slide is a `form` plus its typed fields. Browse all 200+ layouts and their exact payload schemas at
 [slideforge.dev/templates](https://slideforge.dev/templates). The recipes here use:
 
 `hero_statement` (covers) · `kpi_metrics` (metric boards) · `trend_chart` (series over time) ·

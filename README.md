@@ -15,7 +15,7 @@ the same deck.
 
 ## Get a key (free, ~30 seconds)
 
-[**Sign up**](https://slideforge.dev/sign-up) → **60 free slides, no credit card, no subscription** →
+[**Sign up**](https://slideforge.dev/sign-up) → **60 free slides, no credit card, no subscription required** →
 copy your key from [**console/keys**](https://slideforge.dev/console/keys) and save it as a repo secret
 (`Settings → Secrets and variables → Actions`). A render that isn't usable
 [never bills](https://slideforge.dev/pricing).
@@ -51,7 +51,7 @@ Either an envelope or a bare array of slide intents:
 }
 ```
 
-Pick a `form` (150+ layouts: KPI boards, waterfalls, Gantt, org charts, funnels…) and put your real
+Pick a `form` (200+ layouts: KPI boards, waterfalls, Gantt, org charts, funnels…) and put your real
 content in its typed fields. Browse every form and its exact payload schema at
 [slideforge.dev/templates](https://slideforge.dev/templates) — or generate the JSON from your own data
 in a previous step (that's the point: the numbers come from your pipeline, not from a model).
