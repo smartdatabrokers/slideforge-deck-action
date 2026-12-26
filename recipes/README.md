@@ -48,6 +48,6 @@ Each slide is a `form` plus its typed fields. Browse all 200+ layouts and their 
 
 ## First time here
 
-You need a key: [sign up](https://slideforge.dev/sign-up) → **60 free slides, no credit card** → copy it
+You need a key: [sign up](https://slideforge.dev/sign-up) → **free slides to start, no credit card** → copy it
 from [console/keys](https://slideforge.dev/console/keys) → save it as the repo secret
 `SLIDEFORGE_API_KEY` (`Settings → Secrets and variables → Actions`).

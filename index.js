@@ -55,7 +55,7 @@ async function main() {
   if (!apiKey) {
     fail(
       "No api-key supplied. Store your SlideForge key as a repo secret and pass it as `api-key`.\n" +
-        "Free key (60 free slides, no credit card): https://slideforge.dev/sign-up -> https://slideforge.dev/console/keys"
+        "Free key (free slides to start, no credit card): https://slideforge.dev/sign-up -> https://slideforge.dev/console/keys"
     );
   }
 
@@ -108,7 +108,7 @@ async function main() {
       fail(
         `Insufficient balance (402). ${detail}\n` +
           `  - If you just configured this: double-check the api-key secret — an invalid key can look like a balance error.\n` +
-          `  - New accounts get 60 free slides: https://slideforge.dev/sign-up\n` +
+          `  - New accounts start with free slides: https://slideforge.dev/sign-up\n` +
           `  - Top up: https://slideforge.dev/console/billing`
       );
     }

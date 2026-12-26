@@ -8,7 +8,7 @@ branding:
 
 inputs:
   api-key:
-    description: 'SlideForge API key (sf_live_...). Store it as a repo secret. Free key — 60 free slides, no card: https://slideforge.dev/sign-up'
+    description: 'SlideForge API key (sf_live_...). Store it as a repo secret. Free key — free slides to start, no card: https://slideforge.dev/sign-up'
     required: true
   deck:
     description: 'Path to a JSON file: either {"name": "...", "slides": [ ...intents... ]} or a bare array of slide intents.'

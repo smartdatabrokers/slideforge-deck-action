@@ -15,7 +15,7 @@ the same deck.
 
 ## Get a key (free, ~30 seconds)
 
-[**Sign up**](https://slideforge.dev/sign-up) → **60 free slides, no credit card, no subscription required** →
+[**Sign up**](https://slideforge.dev/sign-up) → **free slides to start, no credit card, no subscription required** →
 copy your key from [**console/keys**](https://slideforge.dev/console/keys) and save it as a repo secret
 (`Settings → Secrets and variables → Actions`). A render that isn't usable
 [never bills](https://slideforge.dev/pricing).
